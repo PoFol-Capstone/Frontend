@@ -518,5 +518,69 @@
     "date": "2026-11-28T11:48:55.000Z",
     "summary": "Essays from designers in the middle of the AI storm. Most conversations about AI in design are about how. How other teams are prototyping with it, how AI is making them more productive, what it’s doi…",
     "image": "https://cdn-images-1.medium.com/max/1000/1*iIsgJsUR2tTr7pFlGME8JQ.png"
+  },
+  {
+    "source": "Smashing Magazine",
+    "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+    "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+    "date": "2026-11-30T10:00:00.000Z",
+    "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you co…",
+    "image": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Shut up and drive",
+    "link": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4",
+    "date": "2026-11-30T11:06:53.000Z",
+    "summary": "Our obsession with conversational AI in cars might be making driving less safe; here’s why. Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/2600/0*WwA7dr62mBODuJsV.jpg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "What AI is doing to us, How to write skills, Are we building better things",
+    "link": "https://uxdesign.cc/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-4b1cafb424e8?source=rss----138adf9c44c---4",
+    "date": "2026-11-30T13:57:47.000Z",
+    "summary": "Weekly curated resources for designers — thinkers and makers. This is an experimental series written by designers who are living through this like everyone else, struggling, learning, and unlearning…",
+    "image": "https://cdn-images-1.medium.com/max/1024/0*YdxYgb09OqmTYShG.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "We’ve designed away the disagreement",
+    "link": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4",
+    "date": "2026-11-30T22:28:09.000Z",
+    "summary": "What happens when algorithms and AI assistants stop challenging the way we think? Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1672/1*P1ti1iQluD3wij0m5bTp-Q.png"
+  },
+  {
+    "source": "Smashing Magazine",
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+    "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+    "date": "2026-12-01T10:00:00.000Z",
+    "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+    "image": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "When GenAIs color brew for color deficiency",
+    "link": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4",
+    "date": "2026-12-01T11:49:00.000Z",
+    "summary": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for… Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1836/1*2HeaP8Djgt2QICRiBfw69A.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Do AI models design apps that look native?",
+    "link": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4",
+    "date": "2026-12-01T11:49:27.000Z",
+    "summary": "I asked six AI models for the same apps. They draw native, but not today’s: Android as it was in 2021, the iPhone before iOS 26. Claude, Anthropic’s assistant, helped me write this article and read t…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*Ka1bgOe96Twm7B7DJOMrsQ.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Charting media literacy: on color, contrast & how few are “few-barriers”",
+    "link": "https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4",
+    "date": "2026-12-01T11:50:45.000Z",
+    "summary": "Seeing is not reading. Cover image designed by the author Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumpti…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg"
   }
 ]
