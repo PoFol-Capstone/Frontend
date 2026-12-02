@@ -582,5 +582,53 @@
     "date": "2026-12-01T11:50:45.000Z",
     "summary": "Seeing is not reading. Cover image designed by the author Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumpti…",
     "image": "https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+    "link": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+    "date": "2026-12-01T15:00:00.000Z",
+    "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "You’re living in a networking event that never ends",
+    "link": "https://uxdesign.cc/youre-living-in-a-networking-event-that-never-ends-66f3d4f9d1bb?source=rss----138adf9c44c---4",
+    "date": "2026-12-01T22:49:37.000Z",
+    "summary": "My audience doesn’t buy me happiness, but it’s my best investment to date Your followers are like a public price tag attached to you Follower count, aka the price tag everyone can see Nobody has ever…",
+    "image": "https://cdn-images-1.medium.com/max/1024/0*SiBLYyXReiiKPCqt.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Say it out loud: The answer to one of design’s most pressing problems",
+    "link": "https://uxdesign.cc/say-it-out-loud-the-answer-to-one-of-designs-most-pressing-problems-02fc2fa913bb?source=rss----138adf9c44c---4",
+    "date": "2026-12-01T22:49:53.000Z",
+    "summary": "How the ironies of automation are changing design, and how to solve it Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1346/1*W-xnnLMMzGs7uvs0CFql3Q.png"
+  },
+  {
+    "source": "Nielsen Norman Group",
+    "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
+    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "date": "2026-12-02T14:42:28.000Z",
+    "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 202…",
+    "image": ""
+  },
+  {
+    "source": "Nielsen Norman Group",
+    "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
+    "link": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+    "date": "2026-12-02T14:56:43.000Z",
+    "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
+    "image": ""
+  },
+  {
+    "source": "Figma Blog",
+    "title": "How we secure Figma’s multiplayer agent platform",
+    "link": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+    "date": "2026-12-02T22:45:00.000Z",
+    "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
   }
 ]
