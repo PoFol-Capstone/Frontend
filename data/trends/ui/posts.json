@@ -630,5 +630,45 @@
     "date": "2026-12-02T22:45:00.000Z",
     "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
     "image": "https://cdn.sanity.io/images/599r6htc/regionalized/88e8f17e4688cf012e6797d62355ac99d8d4049c-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Missing trash cans, shifting norms",
+    "link": "https://uxdesign.cc/why-japan-has-started-asking-you-not-to-eat-while-walking-1820fd19f1fe?source=rss----138adf9c44c---4",
+    "date": "2026-12-02T22:15:36.000Z",
+    "summary": "On the expiration date of design, and why we’re asked not to eat while walking Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*1y8BdKcDWdqsKTubKTH4kQ.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "The designer you can’t afford to cut",
+    "link": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb?source=rss----138adf9c44c---4",
+    "date": "2026-12-02T22:16:37.000Z",
+    "summary": "What happens to the designer’s job when the same person has to figure out why customers are leaving and ship a fix by Friday? Credit: Cutting Jobs Through Redundancy Illustration by CIPHR Connect, vi…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*h948qUu4__OuecFDOpb5vA.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+    "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4",
+    "date": "2026-12-03T11:49:19.000Z",
+    "summary": "We keep a human in the loop so the blame has a body to land on. Usage went up. Trust went down. What actually changed is who we expect to answer when it’s wrong. In 2025, I did a study about where pe…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "How to prevent drift in your design system",
+    "link": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+    "date": "2026-12-03T15:46:47.936Z",
+    "summary": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/30b894a6f717e394f1d8696836fe89659ebedea3-3264x1836.png?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Hope lies where autocracies fail",
+    "link": "https://uxdesign.cc/hope-lies-where-autocracies-fail-13e7c0fd370b?source=rss----138adf9c44c---4",
+    "date": "2026-12-03T22:02:20.000Z",
+    "summary": "In 2019 I argued that adaptability at the grass-roots level outlives rule from the top. LLMs could serve either side, depending on us. Are we heading for tragedy or will we flourish? In my previous f…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*jlrdCvTgqlaD9IIzUs9Irw.png"
   }
 ]
