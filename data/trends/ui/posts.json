@@ -742,5 +742,53 @@
     "date": "2026-12-08T06:58:29.000Z",
     "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
     "image": "https://media.nngroup.com/media/events/opengraph_images/March_2027_LOT_Social_Card.png"
+  },
+  {
+    "source": "Smashing Magazine",
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+    "date": "2026-12-08T10:00:00.000Z",
+    "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change o…",
+    "image": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Why people ignore emergency alerts: writing for the exhausted",
+    "link": "https://uxdesign.cc/why-people-ignore-emergency-alerts-writing-for-the-exhausted-870264a09017?source=rss----138adf9c44c---4",
+    "date": "2026-12-08T12:12:54.000Z",
+    "summary": "Writing for fear, uncertainty, and the end of the world. Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/2126/1*rtf6OniX_oO1az14Q-ly4Q.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Is the way organisations think the next frontier of design?",
+    "link": "https://uxdesign.cc/is-the-way-organisations-think-the-next-frontier-of-design-2da1d84be6d7?source=rss----138adf9c44c---4",
+    "date": "2026-12-08T12:13:18.000Z",
+    "summary": "As AI becomes a participant in how we think, perhaps some of the most exciting design opportunities lie beyond the products, services and… Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1619/1*XYw0xVbNgVzfz2vmEPnw8Q.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Why your design conversations with leadership need to be brilliant and short",
+    "link": "https://uxdesign.cc/why-your-design-conversations-with-leadership-need-to-be-brilliant-and-short-ecd0bb8f7cde?source=rss----138adf9c44c---4",
+    "date": "2026-12-08T12:13:28.000Z",
+    "summary": "The most important communication skill for designers: when to stop talking Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*Kq2vQy1N43M89l1ltj2ufA.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Care as a feature",
+    "link": "https://uxdesign.cc/care-as-a-feature-6755b2e6c29a?source=rss----138adf9c44c---4",
+    "date": "2026-12-08T23:28:03.000Z",
+    "summary": "What‘s at risk when care disappears. The outage no one logs It’s 6:15 p.m., and Chris is on the shoulder of the highway changing a flat tire. Daycare closes at 6:30 p.m. His spouse is sick, and he go…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*ZVAvDSagxT0vJRLZN87mqQ.png"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "Inside a Figma PM’s AI toolkit",
+    "link": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+    "date": "2026-12-09T00:04:00.000Z",
+    "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/bbbd715863ae9596492a6b6eda14af49a9b802de-2400x1260.png?w=1200&q=70&fit=max&auto=format"
   }
 ]
