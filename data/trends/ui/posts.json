@@ -926,5 +926,77 @@
     "date": "2026-12-13T11:18:03.000Z",
     "summary": "What Duolingo reveals about the seductive promise of doing more with AI I recently showed my Designing for Mobile class two documentaries about Duolingo. After watching each one, I asked my students…",
     "image": "https://cdn-images-1.medium.com/max/1024/1*9OezlyF_W59eR1yX2QD6eQ.jpeg"
+  },
+  {
+    "source": "web.dev",
+    "title": "New to the web platform in November",
+    "link": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "date": "2026-12-14T08:00:00.000Z",
+    "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+    "image": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+    "link": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4",
+    "date": "2026-12-14T12:10:16.000Z",
+    "summary": "Weekly curated resources for designers — thinkers and makers. “There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was…",
+    "image": "https://cdn-images-1.medium.com/max/1024/0*X2LhOBfRqbz1pb1m.png"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "Workflow lab: From existing code to editable designs with MCP",
+    "link": "https://www.figma.com/blog/workflow-lab-mcp/",
+    "date": "2026-12-14T20:21:00.000Z",
+    "summary": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/ace7862f7de9feadc42de0badfed1ff5bd90e980-1056x594.jpg?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Stop answering me. Show me where I am.",
+    "link": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4",
+    "date": "2026-12-14T21:15:43.000Z",
+    "summary": "Why the next AI interface isn’t a better answer, it’s a territory you can walk. Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/2600/1*9ngsipE999Y0rAJRhJZHNA.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Designing with AI: what I learned at Design Matters Tokyo 2026",
+    "link": "https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4",
+    "date": "2026-12-14T21:16:06.000Z",
+    "summary": "I went to Tokyo’s international design conference. Almost every talk came back to AI. Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Behind the curtain: the importance of transparency in gamification and AI",
+    "link": "https://uxdesign.cc/seeing-the-system-behind-the-curtain-the-importance-of-transparency-in-gamification-and-ai-ead3c0fe52b7?source=rss----138adf9c44c---4",
+    "date": "2026-12-14T21:16:33.000Z",
+    "summary": "If people can’t understand how your system works, they can’t trust it, and they can’t really choose it. Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1740/1*g-86T3F2UlGvCgNxPloBqw.png"
+  },
+  {
+    "source": "Smashing Magazine",
+    "title": "Debugging Mobile Applications On Real Devices",
+    "link": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+    "date": "2026-12-15T10:00:00.000Z",
+    "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for findi…",
+    "image": "http://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "Explore, design, and build with the Figma plugin in ChatGPT",
+    "link": "https://www.figma.com/blog/figma-plugin-in-chatgpt/",
+    "date": "2026-12-15T15:05:00.000Z",
+    "summary": "Bring Figma’s collaborative canvas to ChatGPT, where your team can explore, edit, and build on ideas together.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/a3132270e9106e9ca55c12ce3d52628e2b5290a7-3262x1836.png?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "How we brought code to the Figma platform",
+    "link": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/",
+    "date": "2026-12-15T16:02:00.000Z",
+    "summary": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and p…",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
   }
 ]
