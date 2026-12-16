@@ -998,5 +998,45 @@
     "date": "2026-12-15T16:02:00.000Z",
     "summary": "Over the past two years, we’ve expanded how you can build with code in Figma: from a static site builder to a full-stack code platform. To support this evolution, we’ve built new infrastructure and p…",
     "image": "https://cdn.sanity.io/images/599r6htc/regionalized/15eeffb85f543573b0743a50b62e6949c74a22bf-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "9 updates that change how you work with the Figma agent",
+    "link": "https://www.figma.com/blog/9-figma-agent-updates/",
+    "date": "2026-12-15T18:00:00.000Z",
+    "summary": "From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/50fb81dcb5af1ec7758423054fd8083ad94c5f20-1892x1034.png?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "GTA 6 and what AI doesn’t design",
+    "link": "https://uxdesign.cc/gta-6-and-what-ai-doesnt-design-3ef7e2210675?source=rss----138adf9c44c---4",
+    "date": "2026-12-15T23:04:40.000Z",
+    "summary": "Using AI is not why the design is good ❝ The only way we’re gonna get through this is by sticking together. Being a team.❞ Lucia Caminos, Grand Theft Auto VI Leonida, GTA 6 © Rockstar Games I’m forty…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*R89nt6wy-i22xB6qxj02vw.avif"
+  },
+  {
+    "source": "UX Collective",
+    "title": "Human-in-the-loop AI needs more than an “Approve” button",
+    "link": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4",
+    "date": "2026-12-15T23:04:51.000Z",
+    "summary": "Designers can turn the illusion of human oversight into real control. The first time an AI agent asked for my permission to run a command, I read every word. A week later, I was clicking “Approve” (a…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*3BCe8F1wSbk7bYwLpMAm8Q.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "How a 40-year-old design solution can help a new AI problem",
+    "link": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4",
+    "date": "2026-12-15T23:08:20.000Z",
+    "summary": "Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1400/1*_wiXo1jTZd_D3YcJ_iFBvQ.png"
+  },
+  {
+    "source": "UX Collective",
+    "title": "AI isn’t to blame. The people who own it are.",
+    "link": "https://uxdesign.cc/ai-isnt-to-blame-the-people-who-own-it-are-919b53be234f?source=rss----138adf9c44c---4",
+    "date": "2026-12-16T07:34:32.000Z",
+    "summary": "What a decade in AI taught me about who to blame. Every week brings a new AI headline: stolen artwork, deepfakes, data centers draining water supplies, jobs vanishing overnight. It’s easy to point at…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*P9fDIu6GawhfNVibc7rhNQ.png"
   }
 ]
