@@ -1054,5 +1054,37 @@
     "date": "2026-12-16T22:42:22.000Z",
     "summary": "I built an AI to remember a Yale symposium. The hard part was stopping it from making things up. Four-panel diagram. Panel 1: a single audio waveform of a panel recording. Panel 2: the model splits i…",
     "image": "https://cdn-images-1.medium.com/max/1024/1*O2-3pLjfbbxHhwwWpZmzCw.png"
+  },
+  {
+    "source": "Smashing Magazine",
+    "title": "The Accessibility Debt Of Vibe Coding",
+    "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+    "date": "2026-12-17T08:00:00.000Z",
+    "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build…",
+    "image": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg"
+  },
+  {
+    "source": "Figma Blog",
+    "title": "How we built a data ecosystem for AI agents",
+    "link": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+    "date": "2026-12-17T21:13:00.000Z",
+    "summary": "Here’s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
+    "image": "https://cdn.sanity.io/images/599r6htc/regionalized/1b25f8a78689911e6e83babb92fe5d00076a4460-3264x1836.jpg?w=1200&q=70&fit=max&auto=format"
+  },
+  {
+    "source": "UX Collective",
+    "title": "The safe AI choice means paying a premium to fall behind",
+    "link": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce?source=rss----138adf9c44c---4",
+    "date": "2026-12-17T22:02:57.000Z",
+    "summary": "Companies keep buying the AI nobody can blame them for, and paying a premium to fall behind. Buying the AI nobody can blame you for is a great way to lose money and fall behind at the same time. “Nob…",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*4ngq1hC5zsf3wGjRSSTqEA.jpeg"
+  },
+  {
+    "source": "UX Collective",
+    "title": "The “jigglenomics” of GTA VI",
+    "link": "https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4",
+    "date": "2026-12-17T22:06:21.000Z",
+    "summary": "The unique competencies of Scotland in potted, digital form Continue reading on UX Collective »",
+    "image": "https://cdn-images-1.medium.com/max/1400/0*l9kcPmTS6ck2WVTf"
   }
 ]
