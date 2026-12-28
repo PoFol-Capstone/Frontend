@@ -1,0 +1,107 @@
+{
+  "period": "2026-11",
+  "collectedAt": "2026-12-02T20:33:18.580Z",
+  "source": "GitHub Search API",
+  "sourceUrl": "https://docs.github.com/en/rest/search/search",
+  "globalNewRepos": [
+    {
+      "language": "JavaScript",
+      "count": 1109304
+    },
+    {
+      "language": "TypeScript",
+      "count": 904869
+    },
+    {
+      "language": "Python",
+      "count": 1588446
+    },
+    {
+      "language": "Java",
+      "count": 276351
+    },
+    {
+      "language": "Kotlin",
+      "count": 113262
+    },
+    {
+      "language": "Go",
+      "count": 63832
+    },
+    {
+      "language": "Rust",
+      "count": 100235
+    },
+    {
+      "language": "C++",
+      "count": 145954
+    },
+    {
+      "language": "C#",
+      "count": 140815
+    },
+    {
+      "language": "Swift",
+      "count": 48795
+    },
+    {
+      "language": "Dart",
+      "count": 62301
+    },
+    {
+      "language": "PHP",
+      "count": 97041
+    }
+  ],
+  "koreaUsers": [
+    {
+      "language": "JavaScript",
+      "count": 10234
+    },
+    {
+      "language": "TypeScript",
+      "count": 3586
+    },
+    {
+      "language": "Python",
+      "count": 13942
+    },
+    {
+      "language": "Java",
+      "count": 12289
+    },
+    {
+      "language": "Kotlin",
+      "count": 1200
+    },
+    {
+      "language": "Go",
+      "count": 662
+    },
+    {
+      "language": "Rust",
+      "count": 263
+    },
+    {
+      "language": "C++",
+      "count": 4888
+    },
+    {
+      "language": "C#",
+      "count": 2331
+    },
+    {
+      "language": "Swift",
+      "count": 1116
+    },
+    {
+      "language": "Dart",
+      "count": 537
+    },
+    {
+      "language": "PHP",
+      "count": 911
+    }
+  ],
+  "incomplete": []
+}
